@@ -16,7 +16,11 @@ This project is an end-to-end **GitHub analytics system** that analyzes reposito
 Unlike traditional analytics projects, this system focuses on **growth intelligence**, identifying not just popular repositories but also **fastest-growing technologies and trends**.
 
 ---
+## Live Dashboard
 
+Experience the interactive dashboard in real time: [Dashboard Link](https://git-developer-analytics.streamlit.app)
+
+--- 
 ## 📸 Dashboard Preview
 
 ![Dashboard](images/dashboard.png)
